@@ -1,0 +1,27 @@
+Software Supply-Chain Security Architecture (Conceptual Design)
+Copyright 2026 Dravid Prasad M
+
+This repository contains an original conceptual architecture design,
+written documentation, and an architecture diagram authored by
+Dravid Prasad M, licensed under the Apache License, Version 2.0.
+
+No third-party source code is included in this repository. The design
+references the following projects and standards by name for integration
+and interoperability purposes only. All referenced names, trademarks,
+and product names remain the property of their respective owners:
+
+- OWASP Dependency-Track and CycloneDX, projects of the OWASP Foundation
+  (https://owasp.org/), both licensed under the Apache License 2.0.
+- Syft (https://github.com/anchore/syft), developed by Anchore,
+  licensed under the Apache License 2.0.
+- Jenkins, Cosign, SLSA, in-toto, Kubernetes, Renovate, Dependabot,
+  SonarQube, Checkmarx One, Snyk, Jira and ServiceNow are referenced
+  as proposed integration points and are not distributed here.
+
+Academic context: submitted for the partial fulfilment of the
+Post Graduate Diploma in Cybersecurity Technology (2026-2027),
+Institute of Good Manufacturing Practices India (IGMPI),
+Centre for Cyber Forensics and Cyber Security, New Delhi.
+
+Literature cited in references.md remains the work of its respective
+authors and publishers and is not covered by this licence.
